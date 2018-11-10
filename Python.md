@@ -7,7 +7,7 @@ https://www.pythonforthelab.com/blog/step-by-step-guide-to-building-a-gui/
 
 ### Learning Python 
 Windows paths: https://stackoverflow.com/a/46011113  
-root_folder = os.path.join(pathlib.Path.home(), "Downloads")
+root_folder = os.path.join(pathlib.Path.home(), "Downloads")  
 https://medium.com/@ageitgey/python-3-quick-tip-the-easy-way-to-deal-with-file-paths-on-windows-mac-and-linux-11a072b58d5f  
 urllib.parse.quote("Table of Contents")  
 https://github.com/jakevdp/WhirlwindTourOfPython  
