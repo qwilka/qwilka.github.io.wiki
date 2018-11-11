@@ -15,6 +15,7 @@ https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf
 https://www.w3schools.com/python/default.asp  
 https://realpython.com/  
 https://realpython.com/python-pathlib/#the-problem-with-python-file-path-handling  
+https://riptutorial.com/python  
 
 https://www.fullstackpython.com/  
 https://www.fullstackpython.com/best-python-resources.html  
