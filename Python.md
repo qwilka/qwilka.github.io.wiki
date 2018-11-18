@@ -26,3 +26,7 @@ http://shape-of-code.coding-guidelines.com/
 https://github.com/vstinner/hachoir  
 https://unicodebook.readthedocs.io/  
 http://www.deeplearningbook.org/  
+https://awesome-python.com/  
+
+### misc  
+https://developers.squarespace.com/what-is-json/  
