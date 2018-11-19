@@ -26,7 +26,9 @@ http://shape-of-code.coding-guidelines.com/
 https://github.com/vstinner/hachoir  
 https://unicodebook.readthedocs.io/  
 http://www.deeplearningbook.org/  
-https://awesome-python.com/  
+https://awesome-python.com/ 
+https://www.pythonforthelab.com/blog/   
 
 ### misc  
 https://developers.squarespace.com/what-is-json/  
+http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html  
