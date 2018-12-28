@@ -29,6 +29,7 @@ http://www.deeplearningbook.org/
 https://awesome-python.com/ 
 https://www.pythonforthelab.com/blog/   
 https://www.pythonforengineers.com/python-for-scientists-and-engineers/  
+https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#python  
 
 ### computational python
 http://www.scipy-lectures.org/  
