@@ -28,6 +28,7 @@ https://unicodebook.readthedocs.io/
 http://www.deeplearningbook.org/  
 https://awesome-python.com/ 
 https://www.pythonforthelab.com/blog/   
+https://www.pythonforengineers.com/python-for-scientists-and-engineers/  
 
 ### computational python
 http://www.scipy-lectures.org/  
