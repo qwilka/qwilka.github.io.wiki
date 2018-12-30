@@ -4,3 +4,4 @@ Welcome to the qwilka.github.io wiki!
 http://arogozhnikov.github.io/  
 https://ipython-books.github.io/  
 https://gohugo.io/  
+https://solomonmg.github.io/  
